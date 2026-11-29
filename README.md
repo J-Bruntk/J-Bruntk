@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- MICHIRU BANNER -->
-<img src="./michiru-banner.jpg" width="100%" alt="Michiru Kagemori - BNA">
+<img src="./michiru.jpe" width="100%" alt="Michiru Kagemori - BNA">
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=FF1493&height=90&section=header&text=BruNtk%20%E2%99%A1&fontSize=40&fontColor=FFFFFF&animation=twinkling" width="100%">
 
