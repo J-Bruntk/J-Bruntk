@@ -4,7 +4,7 @@
 
 # 💜 𝓙-𝓑𝓻𝓾𝓝𝓽𝓴 💜
 
-### ୨୧ Michiru Kagemori, my life (Supremacy) ୨୧
+### ୨୧< THE GUAXINIM DO SITE 🇧🇷🦝 >୨୧
 
 `♡ BruXinin` · `🇧🇷 Bahia, Brazil`
 
