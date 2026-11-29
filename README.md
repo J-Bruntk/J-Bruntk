@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/michiru-banner.jpe" width="100%" alt="Michiru cover" />
+
 
 # 💜 𝓙-𝓑𝓻𝓾𝓝𝓽𝓴 💜
 
