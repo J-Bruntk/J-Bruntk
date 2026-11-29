@@ -1,64 +1,163 @@
+<div align="center">
+
+<img src="assets/michiru-banner.jpe" width="100%" alt="Michiru cover" />
+
+# 💜 𝓙-𝓑𝓻𝓾𝓝𝓽𝓴 💜
+
+### ୨୧ Michiru Kagemori, my life (Supremacy) ୨୧
+
+`♡ BruXinin` · `🇧🇷 Bahia, Brazil`
+
+[![GitHub](https://img.shields.io/badge/GITHUB-J--BruNtk-c69aff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/J-BruNtk)
+[![Steam](https://img.shields.io/badge/STEAM-BruNtk-9b70d6?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/BruNtk/)
+[![YouTube](https://img.shields.io/badge/YOUTUBE-BruNtk-ff83c8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BruNtk)
+
+<img src="assets/michiru-stick.jpg" width="180" alt="BruXinin profile picture" />
+
+**✦ WELCOME TO MY DIGITAL WORLD ✦**
+
+`Y2K ✧ PINK ✧ PURPLE ✧ ANIME ✧ GAMING`
+
+</div>
+
+---
 
 <div align="center">
 
-<!-- MICHIRU BANNER -->
-<img src="./michiru-banner.jpe" width="100%" alt="Michiru Kagemori - BNA">
+# 🐺 ABOUT ME
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=FF1493&height=90&section=header&text=BruNtk%20%E2%99%A1&fontSize=40&fontColor=FFFFFF&animation=twinkling" width="100%">
+<img src="assets/michiru-cute.gif" width="150" />
 
-# 💗 MICHIRU KAGEMORI SUPREMACY 💜
+</div>
 
-### ୨୧ 𝒘𝒆𝒍𝒄𝒐𝒎𝒆 𝒕𝒐 𝒎𝒚 𝒘𝒐𝒓𝒍𝒅! ୨୧
+- ♡ Nickname: BruNtk / BruXinin
+- ♡ Favorite character: Michiru Kagemori
+- ♡ Favorite anime: BNA: Brand New Animal
+- ♡ Favorite game series: Shantae
+- ♡ Interests: Gaming, anime, digital art and programming.
+- ♡ Learning Python and game development.
+- ♡ Pink and purple aesthetic enthusiast.
 
-`★ Y2K` `♡ ANIME` `✧ BNA` `☆ KAWAII`
+---
 
-**MICHIRU IS THE QUEEN.**
+<div align="center">
 
-<img src="https://media1.tenor.com/m/JKkX9l5PxOsAAAAd/michiru-bna.gif" width="260" alt="Michiru BNA GIF">
+# 💗 MICHIRU KAGEMORI GALLERY
 
-♡ ━━━━━━━━━━━━━━━━━━━━━ ♡
+**MY FAVORITE TANUKI GIRL!**
 
-## 🎀 ABOUT ME
+<img src="assets/michiru-01.gif" width="200" />
+<img src="assets/michiru-02.gif" width="200" />
 
-୨୧ **Nick:** BruNtk / BruXinim
+<img src="assets/michiru-art-01.jpe" width="170" />
+<img src="assets/michiru-art-02.jpg" width="170" />
+<img src="assets/michiru-art-03.jpe" width="170" />
 
-୨୧ **Favorite character:** Michiru Kagemori
+### ✦ Cute · Wild · Beautiful · Iconic ✦
 
-୨୧ **Favorite anime:** BNA (Brand New Animal)
+</div>
 
-୨୧ **Aesthetic:** Y2K / Cyber / Kawaii
+---
 
-୨୧ **Favorite colors:** Pink & Purple
+<div align="center">
 
-୨୧ just a Michiru enthusiast living in a digital world!
+**♡ Y2K · Kawaii · Anime · Fashion · Digital Art ♡**
 
-♡ ━━━━━━━━━━━━━━━━━━━━━ ♡
+</div>
 
-## 💿 MY INTERESTS
+*Artworks belong to their respective artists. Please credit artists and respect their permissions.*
 
-<img src="https://img.shields.io/badge/MICHIRU%20SUPREMACY-FF1493?style=for-the-badge&logoColor=white">
-<img src="https://img.shields.io/badge/BNA-9932CC?style=for-the-badge">
-<img src="https://img.shields.io/badge/ANIME-DA70D6?style=for-the-badge">
-<img src="https://img.shields.io/badge/Y2K-FF69B4?style=for-the-badge">
+---
 
-♡ ━━━━━━━━━━━━━━━━━━━━━ ♡
+<div align="center">
 
-## ✨ MY GITHUB STATS
+# 🎮 MY STEAM PROFILE
 
-<img src="https://github-readme-stats.vercel.app/api?username=BruNtk&show_icons=true&hide_border=true&bg_color=FFF0FA&title_color=FF1493&icon_color=9932CC&text_color=9932CC">
+<a href="https://steamcommunity.com/id/BruNtk/">
+<img src="https://img.shields.io/badge/VISIT%20MY%20STEAM-9b70d6?style=for-the-badge&logo=steam&logoColor=white" />
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BruNtk&layout=compact&hide_border=true&bg_color=FFF0FA&title_color=FF1493&text_color=9932CC">
+### ✧ MY MOST PLAYED GAMES ✧
 
-♡ ━━━━━━━━━━━━━━━━━━━━━ ♡
+</div>
 
-## 💗 MICHIRU FOREVER 💗
+| Game | Playtime |
+|---|---:|
+| 🏙️ SimCity 4 Deluxe | 22.3 hours |
+| 💗 The Sims 4 | 20.5 hours |
+| 🔧 Garry's Mod | 15 hours |
+| 🌌 Wallpaper Engine | 14.1 hours |
+| ⚔️ Toram Online | 7.5 hours |
+| ☕ Coffee Talk | 6.2 hours |
+| 🧞 Shantae and the Seven Sirens | 4.6 hours |
 
-*“I just wanna live my own life!”*
+<sub>Playtime based on my Steam screenshots. Values may change.</sub>
 
-**THANK YOU FOR VISITING MY PROFILE!**
+---
 
-୨୧ ☆ ♡ ☆ ୨୧
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FF1493&height=120&section=footer">
+# 🧞 SHANTAE COLLECTION
+
+### MY FAVORITE GAME SERIES!
+
+<a href="https://store.steampowered.com/app/253840/">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/253840/library_600x900.jpg" width="135" />
+</a>
+<a href="https://store.steampowered.com/app/277890/">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/277890/library_600x900.jpg" width="135" />
+</a>
+<a href="https://store.steampowered.com/app/1191630/">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1191630/library_600x900.jpg" width="135" />
+</a>
+<a href="https://store.steampowered.com/app/345820/">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/345820/library_600x900.jpg" width="135" />
+</a>
+
+♡ Shantae: Half-Genie Hero
+
+♡ Shantae: Risky's Revenge — Director's Cut
+
+♡ Shantae and the Seven Sirens
+
+♡ Shantae and the Pirate's Curse
+
+</div>
+
+---
+
+<div align="center">
+
+# 📺 MY YOUTUBE CHANNEL
+
+<a href="https://www.youtube.com/@BruNtk">
+<img src="https://img.shields.io/badge/SUBSCRIBE%20TO%20MY%20CHANNEL-ff83c8?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+
+<img src="assets/michiru-youtube.gif" width="170" />
+
+**Gaming, videos and more! ♡**
+
+</div>
+
+---
+
+<div align="center">
+
+# 💻 GITHUB STATISTICS
+
+<img src="https://github-readme-stats.vercel.app/api?username=J-BruNtk&show_icons=true&hide_border=true&title_color=d69bff&icon_color=ff91c8&text_color=e8d9ff&bg_color=21162f" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=J-BruNtk&layout=compact&hide_border=true&title_color=d69bff&text_color=e8d9ff&bg_color=21162f" />
+
+---
+
+<img src="assets/michiru-footer.gif" width="190" />
+
+### ♡ THANKS FOR VISITING MY PROFILE ♡
+
+`✧ STAY WILD ✧ STAY CUTE ✧ STAY CREATIVE ✧`
+
+**MICHIRU SUPREMACY FOREVER! 🐺💗**
 
 </div>
