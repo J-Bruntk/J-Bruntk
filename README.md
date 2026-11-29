@@ -65,7 +65,7 @@
 
 </div>
 
-*Artworks belong to their respective artists. Please credit artists and respect their permissions.*
+
 
 ---
 
