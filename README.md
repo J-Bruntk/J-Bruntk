@@ -12,7 +12,7 @@
 [![Steam](https://img.shields.io/badge/STEAM-BruNtk-9b70d6?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/BruNtk/)
 [![YouTube](https://img.shields.io/badge/YOUTUBE-BruNtk-ff83c8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BruNtk)
 
-<img src="assets/michiru-stick.jpg" width="180" alt="BruXinin profile picture" />
+<img src="assets/michiru-stick.jpg" width="220" alt="BruXinin profile picture" />
 
 **✦ WELCOME TO MY DIGITAL WORLD ✦**
 
