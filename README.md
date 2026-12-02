@@ -35,7 +35,7 @@
 - ♡ Favorite anime: BNA: Brand New Animal
 - ♡ Favorite game series: Shantae
 - ♡ Interests: Gaming, anime, digital art and programming.
-- ♡ Learning Python and game development.
+- ♡ Learning Python, Lua, and game development.
 - ♡ Pink and purple aesthetic enthusiast.
 
 ---
